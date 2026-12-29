@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b4f455">
+  <title>Ритм кофе — Пульс</title>
+  <link rel="icon" href="images/desktop/dj.svg">
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/fonts.css">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+  <main>
+    <section class="cover" aria-label="Ритм кофе">
+      <input class="control" type="checkbox" id="speed" aria-label="Ускорить пластинку с 33 до 45 оборотов">
+      <input class="control" type="checkbox" id="night" aria-label="Переключить свет у Люси">
+      <div class="lights"></div>
+      <div class="brand"><img src="images/desktop/lucy.svg" alt="">ПУЛЬС</div>
+      <p class="tagline">Цифровая кофейня</p>
+      <i class="spark s1"></i><i class="spark s2"></i>
+      <h1>РИТМ<br>КОФЕ</h1>
+      <div class="groove">
+        <label class="vinyl" for="speed" title="Смени скорость пластинки">
+          <span class="record-label">
+            <img src="images/desktop/cup.svg" alt="">
+            <strong>ПУЛЬС</strong>
+          </span>
+        </label>
+      </div>
+      <div class="dj-hand"><img src="images/desktop/hand.png" alt="Рука диджея над пластинкой"></div>
+      <label class="pop" for="night" title="Щёлкни по Люсе, чтобы переключить свет">
+        <img src="images/desktop/dj.svg" alt="Люся в наушниках">
+      </label>
+      <i class="mark m1"></i><i class="mark m2"></i>
+      <i class="spark s3"></i><i class="spark s4"></i>
+      <label class="speed-switch" for="speed" title="Смени скорость пластинки">
+        <span>33</span><span>45</span>
+      </label>
+      <a class="scroll-down" href="#mix"><i class="arrow"></i>Крути вниз</a>
+    </section>
+
+    <div class="tape">
+      <div class="words">
+        <span>Кофе покрепче <i></i> Музыку погромче <i></i></span>
+        <span aria-hidden="true">Кофе покрепче <i></i> Музыку погромче <i></i></span>
+        <span aria-hidden="true">Кофе покрепче <i></i> Музыку погромче <i></i></span>
+        <span aria-hidden="true">Кофе покрепче <i></i> Музыку погромче <i></i></span>
+      </div>
+    </div>
+
+    <section class="deck" id="mix" aria-label="Микстейп Люси">
+      <input class="control" type="checkbox" id="flip" aria-label="Перевернуть кассету">
+      <input class="control" type="checkbox" id="first" aria-label="Собрать первую ноту">
+      <input class="control" type="checkbox" id="second" aria-label="Собрать вторую ноту">
+      <input class="control" type="checkbox" id="third" aria-label="Собрать третью ноту">
+      <div class="rays"></div>
+      <div class="soundwave"></div>
+      <label class="note n1" for="first" title="Первая нота"></label>
+      <label class="note n2" for="second" title="Вторая нота"></label>
+      <label class="note n3" for="third" title="Третья нота"></label>
+      <i class="spark s5"></i><i class="spark s6"></i>
+      <i class="bolt b1"></i><i class="bolt b2"></i>
+      <div class="float">
+        <label class="cassette" for="flip">
+          <span class="side side-a">
+            <b class="letter">A</b><strong>Тихий фокус</strong>
+            <span class="time">36:12</span>
+            <span class="stripe"></span>
+            <span class="holes"><i class="wheel"></i><i class="film"></i><i class="wheel"></i></span>
+            <small>ПУЛЬС</small><em>78 BPM</em>
+          </span>
+          <span class="side side-b">
+            <b class="letter">Б</b><strong>После пар</strong>
+            <span class="time">28:40</span>
+            <span class="stripe"></span>
+            <span class="holes"><i class="wheel"></i><i class="film"></i><i class="wheel"></i></span>
+            <small>ПУЛЬС</small><em>118 BPM</em>
+          </span>
+        </label>
+      </div>
+      <div class="prize" aria-live="polite">
+        <span>Собери ноты</span>
+        <a class="album-a" href="images/desktop/focus.png" download="Пульс — Тихий фокус.png"
+           aria-label="Скачать обложку «Тихий фокус»">Скачать обложку А</a>
+        <a class="album-b" href="images/desktop/after.png" download="Пульс — После пар.png"
+           aria-label="Скачать обложку «После пар»">Скачать обложку Б</a>
+      </div>
+      <label class="flip-hint" for="flip"><i class="skip"></i>Переверни</label>
+    </section>
+
+    <section class="pads" aria-label="Выбери ритм">
+      <input class="control" id="beat" name="sound" type="radio" checked aria-label="Бит">
+      <input class="control" id="steam" name="sound" type="radio" aria-label="Пар">
+      <input class="control" id="pulse" name="sound" type="radio" aria-label="Пульс">
+      <input class="control" id="bell" name="sound" type="radio" aria-label="Звон">
+      <div class="display">
+        <div class="grid"></div>
+        <div class="equalizer"></div>
+        <div class="readout"><span>ТУЦ-ТУЦ</span><span>ПШ-Ш-Ш</span><span>ТУК-ТУК</span><span>ДЗЫНЬ!</span></div>
+        <div class="equalizer"></div>
+      </div>
+      <div class="keys">
+        <label for="beat" title="Бит"><i class="mini-disc"></i></label>
+        <label for="steam" title="Пар"><i class="mug"></i></label>
+        <label for="pulse" title="Пульс"><i class="love"></i></label>
+        <label for="bell" title="Звон"><i class="asterisk"></i></label>
+      </div>
+      <div class="rail"><span></span>Нажимай<span></span></div>
+    </section>
+
+    <section class="outro" aria-label="Финал">
+      <input class="control" type="checkbox" id="extra" aria-label="Добавить второй стаканчик">
+      <div class="sun"></div>
+      <label class="paper-cup" for="extra" title="Ещё по одной?">
+        <span class="second-cup">
+          <img src="images/desktop/coffee.png" alt="">
+          <span class="print"><img src="images/desktop/heart.svg" alt="">ПУЛЬС</span>
+        </span>
+        <span class="first-cup">
+          <img src="images/desktop/coffee.png" alt="Чёрный кофе выплёскивается из стаканчика">
+          <span class="print"><img src="images/desktop/lucy.svg" alt="">ПУЛЬС</span>
+        </span>
+      </label>
+      <label class="note n4" for="extra" title="Ещё по одной?"></label>
+      <label class="note n5" for="extra" title="Ещё по одной?"></label>
+      <i class="spark s7"></i><i class="spark s8"></i>
+      <h2>
+        <label for="extra">
+          <span>ЕЩЁ ПО<br>ОДНОЙ?</span>
+          <span>ДАВАЙ<br>ДВЕ! <i></i></span>
+        </label>
+      </h2>
+      <div class="signature">ПУЛЬС <img src="images/desktop/lucy.svg" alt=""></div>
+      <img class="barcode" src="images/desktop/price.svg" alt="">
+      <div class="check"></div>
+    </section>
+  </main>
+</body>
+</html>

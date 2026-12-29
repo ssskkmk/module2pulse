@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="#121210">
+<defs><path id="ring" d="M200 200m-169 0a169 169 0 1 1 338 0a169 169 0 1 1-338 0"/></defs>
+<g fill="none" stroke="#13120f"><circle cx="200" cy="200" r="192" stroke-width="3"/><circle cx="200" cy="200" r="158" stroke-width="2"/><circle cx="200" cy="200" r="39" stroke-width="2"/><circle cx="200" cy="200" r="22" stroke-width="1"/></g>
+<text font-family="monospace" font-size="16.5" font-weight="bold" letter-spacing="2"><textPath href="#ring" textLength="1059">ПУЛЬС ★ ЦИФРОВАЯ КОФЕЙНЯ ★ РИТМ КОФЕ ★ СТОРОНА Б ★ ПУЛЬС ★ ЦИФРОВАЯ КОФЕЙНЯ ★ РИТМ КОФЕ ★ СТОРОНА Б ★ </textPath></text>
+<g font-family="monospace" font-weight="bold" font-size="21" text-anchor="middle"><text x="104" y="207">45</text><text x="297" y="207">СТЕРЕО</text></g>
+<circle cx="200" cy="200" r="12"/>
+</svg>

@@ -1,0 +1,360 @@
+.record-label {
+    animation: spin 14s linear infinite;
+    transition: background-color .32s;
+}
+
+.dj-hand img {
+    animation: scratch 5s ease-in-out infinite;
+}
+
+.pop {
+    transition: transform .24s;
+}
+
+.pop::before {
+    animation: spin 28s linear infinite reverse;
+}
+
+.pop img {
+    animation: dance .8s steps(2) infinite;
+}
+
+.scroll-down .arrow {
+    animation: next 1.16s steps(4) infinite;
+}
+
+.spark {
+    animation: glitter 2.2s steps(3) infinite;
+}
+
+.s2 {
+    animation-delay: -.6s;
+}
+
+.s3 {
+    animation-delay: -1.5s;
+}
+
+#speed:checked ~ .groove .record-label {
+    animation-duration: 10.37s;
+}
+
+.dj-hand {
+    transition: transform .42s;
+}
+
+.lights {
+    transition: background-color .35s;
+}
+
+#night:checked ~ .pop img {
+    animation-duration: .42s;
+}
+
+.words {
+    animation: run 18s linear infinite;
+}
+
+.rays {
+    animation: spin 150s linear infinite;
+}
+
+.soundwave {
+    transition: filter .55s;
+    animation: stretch 2s ease-in-out infinite alternate;
+}
+
+.cassette {
+    transition: transform .75s cubic-bezier(.36,.1,.23,1.18);
+}
+
+.wheel {
+    animation: spin var(--speed) linear infinite;
+}
+
+#flip:checked ~ .soundwave {
+    animation-duration: 1.15s;
+}
+
+.flip-hint {
+    transition: transform .22s;
+}
+
+.note {
+    animation: drift 2.35s steps(6) infinite alternate;
+}
+
+.n2 {
+    animation-delay: -1.1s;
+}
+
+.bolt {
+    animation: glitter 1.9s steps(4) infinite;
+}
+
+.deck .note {
+    transition: scale .2s;
+}
+
+#first:checked ~ .n1, #second:checked ~ .n2, #third:checked ~ .n3 {
+    animation: pump .9s steps(3) infinite;
+}
+
+#flip:not(:checked) ~ #first:checked ~ #second:checked ~ #third:checked ~ .prize .album-a,
+#flip:checked ~ #first:checked ~ #second:checked ~ #third:checked ~ .prize .album-b {
+    animation: prize-in .42s steps(5);
+}
+
+@keyframes prize-in {
+    from {
+        scale: .8;
+        rotate: -9deg;
+    }
+
+    70% {
+        scale: 1.07;
+    }
+}
+
+.readout span {
+    animation: pump .77s steps(3) infinite;
+}
+
+.equalizer {
+    animation: bounce .77s steps(4) infinite;
+}
+
+.equalizer:last-child {
+    animation-delay: -.14s;
+}
+
+#steam:checked ~ .display .equalizer {
+    animation-duration: 2s;
+}
+
+#pulse:checked ~ .display .equalizer {
+    animation-duration: .53s;
+}
+
+#bell:checked ~ .display .equalizer {
+    animation-duration: .28s;
+}
+
+.keys label {
+    transition: transform .15s, box-shadow .15s;
+}
+
+.keys i {
+    transition: transform .25s;
+}
+
+#beat:checked ~ .keys .mini-disc, #bell:checked ~ .keys .asterisk {
+    animation: spin 4s steps(20) infinite;
+}
+
+#steam:checked ~ .keys .mug {
+    animation: drift 1s steps(4) infinite alternate;
+}
+
+#pulse:checked ~ .keys .love {
+    animation: pump .53s steps(3) infinite;
+}
+
+.sun {
+    animation: spin 80s linear infinite;
+}
+
+.s8 {
+    animation-delay: -.72s;
+}
+
+.check {
+    animation: checks 2s linear infinite;
+}
+
+.first-cup, .second-cup {
+    transition: transform .6s cubic-bezier(.3,.1,.2,1.18);
+}
+
+#extra:checked ~ .sun {
+    animation-direction: reverse;
+    animation-duration: 35s;
+}
+
+#extra:checked ~ h2 span:last-child {
+    animation: prize-in .42s steps(5);
+}
+
+h2 i {
+    animation: pump .7s steps(3) infinite;
+}
+
+.outro .note {
+    transition: top .5s, left .5s;
+}
+
+@keyframes spin {
+    to {
+        rotate: 360deg;
+    }
+}
+
+@keyframes next {
+    50% {
+        translate: 0 .45vw;
+    }
+}
+
+@keyframes glitter {
+    50% {
+        scale: .76;
+    }
+}
+
+@keyframes dance {
+    50% {
+        translate: 0 -.36vw;
+        rotate: -7deg;
+    }
+}
+
+@keyframes drift {
+    to {
+        translate: 0 -1.35vw;
+        rotate: -10deg;
+    }
+}
+
+@keyframes scratch {
+    0%,35%,60%,100% {
+        transform: none;
+    }
+
+    45%,53% {
+        transform: translate(3%, -4%) rotate(5deg);
+    }
+}
+
+@keyframes run {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes stretch {
+    to {
+        scale: 1 1.4;
+    }
+}
+
+@keyframes pump {
+    50% {
+        scale: .91;
+    }
+}
+
+@keyframes bounce {
+    0%,100% {
+        scale: 1 .38;
+    }
+
+    42% {
+        scale: 1 1.05;
+    }
+
+    65% {
+        scale: 1 .64;
+    }
+
+    87% {
+        scale: 1 .8;
+    }
+}
+
+@keyframes checks {
+    to {
+        transform: translateX(-3.2vw);
+    }
+}
+
+@keyframes take-out {
+    from {
+        translate: 0 15%;
+        rotate: 13deg;
+        scale: .68;
+    }
+}
+
+@keyframes jump {
+    from {
+        translate: 0 25%;
+        rotate: -12deg;
+    }
+}
+
+@keyframes snap {
+    from {
+        translate: 0 70%;
+        rotate: -8deg;
+    }
+}
+
+@keyframes lift {
+    to {
+        translate: 36% -26%;
+        rotate: 10deg;
+    }
+}
+
+@supports (animation-timeline: view()) {
+    .float, .paper-cup, .dj-hand {
+        animation: take-out linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 49%;
+    }
+
+    .keys label {
+        animation: snap ease-out both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 25%;
+    }
+
+    .keys label:nth-child(2) {
+        animation-range-end: cover 30%;
+    }
+
+    .keys label:nth-child(3) {
+        animation-range-end: cover 35%;
+    }
+
+    .keys label:nth-child(4) {
+        animation-range-end: cover 40%;
+    }
+
+    .paper-cup {
+        animation-name: jump;
+        animation-range: entry 0% cover 45%;
+    }
+
+    .dj-hand {
+        animation-name: lift;
+        animation-range: exit 0% exit 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media (max-width: 680px) {
+    .check {
+        animation: none;
+    }
+}
