@@ -48,6 +48,12 @@ a:focus-visible {
     overflow: hidden;
 }
 
+.control:focus:not(:focus-visible) {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+}
+
 main::after {
     content: "";
     pointer-events: none;
@@ -1052,6 +1058,26 @@ h2 i {
     filter: drop-shadow(.2vw .22vw 0 var(--ink));
 }
 
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.4em;
+    padding: 1.6em 5%;
+    background: var(--ink);
+    color: var(--paper);
+    font: max(12px, 1.25vw)/1.5 Pixel;
+    text-transform: uppercase;
+}
+
+footer img {
+    width: 1.75em;
+}
+
+footer span {
+    color: var(--lime);
+}
+
 @media (hover: hover) {
     .speed-switch:hover {
         box-shadow: .36vw .36vw 0 var(--pink);
@@ -1478,5 +1504,17 @@ h2 i {
     .check {
         height: 6.4vw;
         background-size: 6.4vw 6.4vw;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 1em;
+        font-size: 3vw;
+    }
+
+    footer p {
+        order: -1;
+        text-align: center;
+        width: 100%;
     }
 }
